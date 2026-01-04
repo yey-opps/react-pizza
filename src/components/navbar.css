@@ -1,0 +1,28 @@
+nav {
+    background-color: #333;
+    padding: 10px;
+  }
+  
+  ul {
+    list-style-type: none;
+    margin: 10px;
+    padding: 0;
+  }
+  
+  li {
+    display: inline-block;
+    margin-right: 15px;
+  }
+  
+  a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: normal;
+    font-size: 16px;
+    transition: color 0.3s ease-in-out;
+  }
+  
+  a:hover {
+    color: #ffcc00; 
+  }
+  

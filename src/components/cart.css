@@ -1,0 +1,31 @@
+.cart-container {
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    background-color: #f8f8f8;
+    text-align: center;
+  }
+  
+  .cart-item {
+    list-style-type: none;
+    margin-bottom: 10px;
+    font-size: 18px;
+    display: block; 
+  }
+  
+  .cart-item span {
+    font-weight: bold;
+    margin-right: 10px;
+  }
+  
+  .total {
+    font-weight: bold;
+    margin-top: 20px;
+    font-size: 20px;
+    color: rgb(0, 82, 0);
+  }
+
+
+
+  
